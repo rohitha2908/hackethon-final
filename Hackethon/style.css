@@ -1,0 +1,77 @@
+body {
+margin:0;
+font-family:sans-serif;
+background:linear-gradient(135deg,#1e3a8a,#9333ea);
+color:white;
+}
+
+nav {
+display:flex;
+justify-content:space-between;
+padding:10px;
+background:#0005;
+}
+
+nav a {color:white;margin:5px;}
+
+.hero {text-align:center;padding:40px;}
+
+.page {text-align:center;padding:20px;}
+
+textarea,input {
+width:80%;
+padding:10px;
+margin:10px;
+border-radius:10px;
+border:none;
+}
+
+button {
+padding:10px 20px;
+border:none;
+border-radius:10px;
+background:#22c55e;
+color:white;
+cursor:pointer;
+}
+
+.bar {
+width:80%;
+height:10px;
+background:#ccc;
+margin:auto;
+border-radius:10px;
+}
+
+#scoreBar {
+height:10px;
+width:0%;
+background:red;
+border-radius:10px;
+}
+
+.popup {
+display:none;
+position:fixed;
+width:100%;
+height:100%;
+background:#0008;
+justify-content:center;
+align-items:center;
+}
+
+.popup-box {
+background:#111;
+padding:20px;
+border-radius:15px;
+text-align:center;
+}
+
+.danger {color:red;}
+
+.card {
+background:#fff2;
+padding:15px;
+margin:10px;
+border-radius:10px;
+}

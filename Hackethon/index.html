@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cyber Shield</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>🛡 Cyber Shield</h2>
+<div>
+<a href="message.html">Message</a>
+<a href="call.html">Calls</a>
+<a href="image.html">AI Images</a>
+<a href="dashboard.html">Dashboard</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Stay Safe in Digital World 🌐</h1>
+<p>Detect scam calls, messages & fake AI images instantly.</p>
+<button onclick="showPopup()">📞 Simulate Call</button>
+</section>
+
+<!-- Popup -->
+<div id="popup" class="popup">
+<div class="popup-box">
+<h2>📞 Incoming Call</h2>
+<p id="num"></p>
+<p class="danger">⚠️ Reported Spam</p>
+<button onclick="closePopup()">Reject</button>
+<button onclick="closePopup()">Accept</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
